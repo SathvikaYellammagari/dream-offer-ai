@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dream Offer AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+
+<div id="homePage">
+
+    <div class="hero">
+
+        <h1>Dream Offer AI</h1>
+
+        <p>Your AI Career Preparation Assistant</p>
+
+        <div>
+
+            <button onclick="showPage('signupPage')">
+                Sign Up
+            </button>
+
+            <button onclick="showPage('loginPage')">
+                Login
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div id="signupPage" class="page">
+
+    <div class="card">
+
+        <h2>Create Account</h2>
+
+        <input
+        type="email"
+        id="signupEmail"
+        placeholder="Enter Email">
+
+        <input
+        type="password"
+        id="signupPass"
+        placeholder="Enter Password">
+
+        <input
+        type="password"
+        id="signupConfirm"
+        placeholder="Confirm Password">
+
+        <button onclick="signup()">
+            Create Account
+        </button>
+
+        <p>
+
+            Already have an account?
+
+            <a href="#" onclick="showPage('loginPage')">
+
+                Login
+
+            </a>
+
+        </p>
+
+    </div>
+
+</div>
+
+
+<div id="loginPage" class="page">
+
+    <div class="card">
+
+        <h2>Login</h2>
+
+        <input
+        type="email"
+        id="loginEmail"
+        placeholder="Enter Email">
+
+        <input
+        type="password"
+        id="loginPass"
+        placeholder="Enter Password">
+
+        <button onclick="login()">
+
+            Login
+
+        </button>
+
+        <p>
+
+            Don't have an account?
+
+            <a href="#" onclick="showPage('signupPage')">
+
+                Sign Up
+
+            </a>
+
+        </p>
+
+    </div>
+
+</div>
+
+
+<div id="dashboardPage" class="page">
+
+<header>
+
+    <h2>Dream Offer AI Dashboard</h2>
+
+    <button
+    class="logout"
+    onclick="logout()">
+
+        Logout
+
+    </button>
+
+</header>
+
+<div class="dashboard">
+
+    <h1>Ask Agentic AI</h1>
+
+    <div class="searchBox">
+
+        <input
+        type="text"
+        id="company"
+        placeholder="Search Company (Google, Amazon, Microsoft...)">
+
+        <button onclick="runAgent()">
+
+            Search
+
+        </button>
+
+    </div>
+
+
+    <div id="overview">
+
+        <h2>Welcome 👋</h2>
+
+        <p>
+
+            Search any company to view
+
+            company overview, eligibility,
+
+            skills, hiring process,
+
+            coding questions,
+
+            aptitude and interview questions.
+
+        </p>
+
+    </div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
